@@ -9,7 +9,7 @@
 | Parameter | Details |
 |---|---|
 | Organization | Techblocks |
-| Client | Michaels, USA & Canada |
+| Client | North American Retail Client (USA & Canada) |
 | Role | Senior Product Manager |
 | Domain | Omnichannel Retail |
 | Project | Enterprise POS Modernization |
@@ -69,7 +69,7 @@ My role was to connect business objectives with engineering execution and enterp
 | Manhattan Omni OMS | Enterprise Order Management | Supports omnichannel order-related workflows |
 | AMS | Store promotion engine layer | Supports store-level promotional requirements |
 | PPA | Pricing and Promotional Analytics | Manages offers, coupons and promotions |
-| Michaels Rewards | Customer loyalty platform | Maintains loyalty account information |
+| North American Retail Client (USA & Canada) Rewards | Customer loyalty platform | Maintains loyalty account information |
 | Chase | Payment gateway | Supports payment authorization workflows |
 | Vertex | Sales tax calculation platform | Supports tax calculation requirements |
 | ECMS | Exempt Certificate Management System | Supports tax-exempt customer verification |
