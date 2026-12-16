@@ -1,8 +1,9 @@
 # Agentic AI-Based Intelligent Order Routing & Fulfillment Optimization
 
-![Domain](https://img.shields.io/badge/Domain-AI%20%26%20Supply%20Chain-blue)
+![Domain](https://img.shields.io/badge/Domain-Omnichannel%20Retail-blue)
 ![Technology](https://img.shields.io/badge/Technology-Agentic%20AI-purple)
-![Architecture](https://img.shields.io/badge/Architecture-API%20Driven-orange)
+![OMS](https://img.shields.io/badge/OMS-Manhattan-orange)
+![Architecture](https://img.shields.io/badge/Architecture-API%20Driven-blue)
 ![Status](https://img.shields.io/badge/Status-Conceptual%20Solution-green)
 
 ## 1. Project Overview
@@ -10,303 +11,500 @@
 | Parameter | Details |
 |---|---|
 | Author | Pranab Sarkar |
-| Product Role | Senior Technical Product Manager |
-| Industry Context | North American Omnichannel Retail |
+| Professional Background | Senior Product Manager, Techblocks |
+| Industry Context | North American Retail Client |
+| Geography | USA & Canada |
 | Project Type | Independent Conceptual Product Solution |
-| Domain | Agentic AI, Order Management & Supply Chain |
-| Reference OMS | Manhattan Omni |
-| Architecture | API-Driven, Multi-Agent Orchestration |
-| Cloud Reference | Google Cloud Platform |
-| Business Objective | Optimize fulfillment cost, delivery SLA and inventory utilization |
+| Domain | Agentic AI, Omnichannel Retail, OMS & Supply Chain |
+| Order Management | Manhattan Omni OMS |
+| Inventory Management Reference | Oracle RMS 12 |
+| Product Information | Riversand PIM |
+| Enterprise Integration | TIBCO ActiveSpaces |
+| Last-Mile Delivery | Delivery Solutions |
+| Proposed AI Platform | Google Cloud Vertex AI |
+| Architecture | API-Driven, Event-Driven & Multi-Agent |
+| Objective | Optimize order routing, fulfillment costs, inventory utilization and delivery SLA |
 
 ## 2. Executive Summary
 
-Enterprise retailers operating across physical stores, distribution centers and digital commerce platforms face complex order fulfillment challenges.
+Enterprise retailers operating across digital commerce platforms, physical retail stores, distribution centers and dropship vendors face complex order fulfillment challenges.
 
-Traditional rule-based order routing can become difficult to maintain when inventory availability, store capacity, delivery commitments, shipping costs and customer preferences change dynamically.
+Traditional order routing primarily relies on predefined business rules. However, inventory availability, store proximity, logistics charges, operational capacity and delivery commitments can change dynamically.
 
-This independent product concept proposes an Agentic AI-enabled order routing solution that evaluates multiple fulfillment options and recommends the most appropriate fulfillment location.
+This conceptual product introduces an Agentic AI-based intelligent order routing capability that works alongside the Order Management System (Manhattan Omni OMS) to evaluate multiple fulfillment options and recommend an eligible, cost-efficient fulfillment location.
 
-The solution is informed by my professional experience in omnichannel retail, Manhattan OMS, ship-from-store, enterprise integrations and intelligent automation.
+The proposed solution is informed by my professional experience in:
 
-The proposed AI layer works alongside the existing OMS rather than replacing its core order management responsibilities.
+- Enterprise Order Management (Manhattan Omni OMS).
+- Retail merchandise and inventory management (Oracle RMS 12).
+- Product Information Management (Riversand PIM).
+- Enterprise application integration (TIBCO).
+- Ship-from-Store fulfillment.
+- Same-day delivery orchestration (Delivery Solutions).
+- Digital commerce and omnichannel retail.
+- Intelligent automation and product engineering.
 
-## 3. Business Problems
+The AI layer provides decision intelligence, while Manhattan Omni OMS remains responsible for order validation, inventory reservation and fulfillment execution.
 
-- High logistics and fulfillment costs.
-- Inefficient utilization of store inventory.
+This is an independent conceptual design, not a claim of a completed client production implementation.
+
+## 3. Business Problem
+
+Enterprise retailers must determine the most appropriate fulfillment location after a customer places an online order.
+
+Potential fulfillment options include:
+
+- Ship-from-Store.
+- Ship-from-Distribution Center.
+- Dropship Vendor Fulfillment.
+- Same-Day Delivery.
+- Buy Online, Pick Up in Store (BOPIS).
+
+Key business challenges include:
+
+- High shipping and handling costs.
+- Inefficient utilization of available store inventory.
 - Excessive dependency on distribution centers.
-- Inventory availability discrepancies.
-- Order cancellations caused by unavailable inventory.
+- Order cancellations due to inventory discrepancies.
 - Delivery SLA breaches.
 - Manual order routing exceptions.
-- Limited visibility into fulfillment decision logic.
-- Complex split shipments.
-- Inconsistent store fulfillment capacity.
-- Static routing rules that are difficult to maintain.
-- Limited ability to evaluate multiple fulfillment alternatives dynamically.
+- Split shipment costs.
+- Limited store fulfillment capacity.
+- Inconsistent inventory availability.
+- Complex coordination between enterprise applications.
+- Limited visibility into routing decision logic.
 
 ## 4. Product Vision
 
-Build an intelligent, explainable and scalable order routing capability that recommends the best eligible fulfillment location by balancing:
+Develop an intelligent order routing product that evaluates available inventory, customer location, logistics costs, delivery SLA, operational capacity and fulfillment eligibility to recommend the most suitable fulfillment option.
 
-- Inventory availability.
-- Customer delivery commitment.
-- Store and warehouse proximity.
-- Shipping and handling costs.
-- Fulfillment capacity.
-- Inventory reservation reliability.
-- Order cancellation risk.
+The product should optimize:
+
+- Fulfillment cost.
+- Delivery speed.
+- Inventory utilization.
+- Order profitability.
 - Customer experience.
-- Business profitability.
+- Store operational efficiency.
+- Order cancellation rates.
+- Fulfillment reliability.
 
-The objective is not simply to select the nearest store but to identify the most appropriate fulfillment option within validated business constraints.
+The objective is not simply to select the nearest store or cheapest delivery partner, but to identify the best eligible fulfillment option within approved business constraints.
 
-## 5. My Product Management Approach
+## 5. My Professional Experience & Product Management Approach
 
-As the product owner of this conceptual solution, my proposed responsibilities include:
+My professional background includes working with enterprise retail applications, Manhattan OMS stakeholders, ship-from-store initiatives, same-day delivery enhancements and cross-functional product delivery teams.
 
-- Define product vision, strategy and measurable business objectives.
-- Conduct discovery with supply chain, store operations and OMS teams.
-- Identify limitations in existing order routing workflows.
-- Define functional and non-functional requirements.
-- Map enterprise application responsibilities and integration dependencies.
-- Collaborate with architecture, engineering and AI teams.
-- Define decision-making policies and business guardrails.
-- Prioritize MVP features and phased product development.
-- Establish evaluation metrics for routing recommendations.
-- Define exception handling and human approval requirements.
-- Align finance stakeholders on fulfillment cost optimization.
-- Establish UAT, pilot rollout and post-launch monitoring frameworks.
+For this independent Agentic AI solution, my proposed product management responsibilities include:
 
-These responsibilities describe my approach to delivering the proposed product and are not claims of a completed production implementation.
+- Define the product vision and fulfillment optimization strategy.
+- Conduct discovery with Manhattan OMS, supply chain and store operations teams.
+- Identify business and technology dependencies across enterprise applications.
+- Define product requirements for inventory availability and order routing.
+- Collaborate with Oracle RMS and inventory stakeholders on inventory data requirements.
+- Coordinate with Google Maps and location intelligence specialists on proximity requirements.
+- Align logistics stakeholders on delivery costs and serviceability.
+- Define API integration requirements with architecture and engineering teams.
+- Define Agentic AI decision-making objectives and guardrails.
+- Establish deterministic business rules for fulfillment eligibility.
+- Prioritize the product backlog and MVP scope.
+- Define UAT scenarios, acceptance criteria and performance KPIs.
+- Develop a financial business case.
+- Establish pilot rollout and operational monitoring frameworks.
+
+These responsibilities describe my proposed approach to delivering the solution, informed by my professional domain experience.
 
 ## 6. Application Landscape & Integration Responsibilities
 
-The following applications are illustrative technology references selected for the proposed architecture.
+### 6.1 Enterprise Retail Applications
 
-| Application | What It Does | Proposed Integration Purpose |
+| Business Function | Application Name | What the Application Does | Integration Purpose |
+|---|---|---|---|
+| Order Management | Manhattan Omni OMS | Enterprise order lifecycle management and fulfillment orchestration | Provides order context, fulfillment candidates and validates routing decisions |
+| Retail Inventory Management | Oracle RMS 12 | Merchandise, item and retail inventory management | Provides relevant inventory and merchandise reference information |
+| Product Information Management | Riversand PIM | Manages product attributes and catalog information | Provides SKU characteristics and applicable fulfillment restrictions |
+| Store Fulfillment | Manhattan Store App / Store Fulfillment Platform | Supports store-level fulfillment activities | Provides picking, packing and fulfillment status |
+| Warehouse Management | Manhattan WMOS | Supports warehouse inventory and fulfillment operations | Provides distribution center fulfillment capabilities |
+| Warehouse Management | JDA WMS | Supports warehouse operations and inventory execution | Alternative warehouse fulfillment reference |
+| Dropship Management | CommerceHub | Connects retailers with dropship vendors | Provides eligible vendor fulfillment workflows |
+| Last-Mile Delivery | Delivery Solutions | Coordinates delivery service providers | Supports delivery serviceability, availability and applicable delivery estimates |
+| Location Intelligence | Google Maps Platform | Provides location and route intelligence | Estimates distance and travel time between fulfillment locations and customers |
+| Enterprise Middleware | TIBCO ActiveSpaces / TIBCO Integration Layer | Supports enterprise data access and application integration, depending on the deployed components | Facilitates authorized enterprise application data exchange |
+| Transactional Email | SendGrid | Sends transactional customer communications | Supports order and shipment notifications |
+| Transactional SMS | Twilio | Sends transactional SMS notifications | Supports order status notifications |
+| Customer Data Platform | Amperity | Unifies customer data for customer analytics and engagement | Optional reference for customer experience analysis |
+| Performance Monitoring | Grafana | Provides monitoring and visualization capabilities | Supports application and integration observability |
+| Business Intelligence | Power BI | Business reporting and data visualization | Supports fulfillment performance and cost reporting |
+
+### 6.2 Proposed AI & Cloud Technology Stack
+
+| Business Function | Proposed Application | Purpose |
 |---|---|---|
-| Manhattan Omni OMS | Enterprise order management and orchestration | Provides order context and executes validated routing decisions |
-| Oracle RMS | Retail merchandise and inventory management | Provides relevant merchandise and inventory reference data |
-| Riversand PIM | Product information management | Supplies product attributes and fulfillment restrictions |
-| Store Fulfillment Platform | Manages store-level fulfillment tasks | Provides store capacity and order fulfillment status |
-| Manhattan WMS | Warehouse management | Provides warehouse inventory and fulfillment capabilities |
-| CommerceHub | Vendor and dropship connectivity | Supports eligible vendor fulfillment options |
-| Delivery Solutions | Last-mile delivery orchestration | Supports delivery availability and service estimates where available |
-| Google Maps Platform | Location and route intelligence | Estimates distance and travel duration |
-| TIBCO | Enterprise middleware technology | Supports application integration and data exchange |
-| Google Cloud Platform | Cloud infrastructure | Reference hosting platform for AI and integration services |
-| Vertex AI | AI development and deployment platform | Supports proposed AI models and agent orchestration |
-| BigQuery | Cloud data analytics platform | Supports historical fulfillment analysis and KPI reporting |
-| Pub/Sub | Event-driven messaging | Supports order and fulfillment event distribution |
-| REST APIs | Application communication interfaces | Supports controlled request and response exchange |
-| Grafana | Monitoring and observability | Tracks integration performance and operational metrics |
-| Power BI | Business intelligence | Supports business performance reporting |
+| Cloud Infrastructure | Google Cloud Platform | Hosting reference for proposed orchestration services |
+| AI Model & Agent Development | Google Cloud Vertex AI | AI model deployment and agent-based workflows |
+| Data Analytics | Google BigQuery | Historical order and fulfillment analysis |
+| Event-Based Communication | Google Cloud Pub/Sub | Distribution of order and inventory events |
+| Microservices Hosting | Google Cloud Run | Hosting proposed routing APIs and orchestration components |
+| API Management | Google Apigee | API security, governance and management |
+| Secrets Management | Google Secret Manager | Secure credential and secret management |
+| AI Monitoring | Google Cloud Monitoring / Grafana | Operational monitoring of proposed services |
 
-Vendor names are technology examples and do not represent a disclosure of any client's actual production architecture.
+The proposed AI technology stack is an architectural recommendation and does not represent a claim of prior hands-on production experience.
 
-## 7. Proposed System Architecture
+Application names are included as technology references, not as disclosure of any client's confidential production integration architecture.
+
+## 7. High-Level System Architecture
 
 ```mermaid
 flowchart TD
 
-    A[E-commerce Platform] --> B[Order Management System]
+    A["Digital Commerce Platform"] --> B["Order Management System (Manhattan Omni OMS)"]
 
-    B --> C[AI Orchestration Layer]
+    B --> C["AI Orchestration Layer (Google Vertex AI - Proposed)"]
 
-    C --> D[Inventory Agent]
-    C --> E[Location Agent]
-    C --> F[Cost Optimization Agent]
-    C --> G[Delivery SLA Agent]
-    C --> H[Capacity and Risk Agent]
+    C --> D["Inventory Intelligence Agent"]
+    C --> E["Location Intelligence Agent"]
+    C --> F["Logistics Cost Optimization Agent"]
+    C --> G["Delivery SLA Agent"]
+    C --> H["Capacity and Risk Agent"]
 
-    D --> I[Inventory Services]
-    E --> J[Location Services]
-    F --> K[Logistics Cost Services]
-    G --> L[Delivery Services]
-    H --> M[Store and Warehouse Capacity]
+    D --> I["Inventory Reference and Availability (Oracle RMS / Manhattan OMS)"]
 
-    D --> N[Decision Engine]
+    E --> J["Location Intelligence Service (Google Maps Platform)"]
+
+    F --> K["Logistics Cost Service (Delivery Solutions / Carrier Rate APIs)"]
+
+    G --> L["Delivery Serviceability (Delivery Solutions)"]
+
+    H --> M["Fulfillment Capacity (Manhattan Store App / Manhattan WMOS)"]
+
+    D --> N["Decision Engine"]
     E --> N
     F --> N
     G --> N
     H --> N
 
-    N --> O[Business Rules Validation]
-    O --> P{Eligible Recommendation}
+    N --> O["Product Eligibility (Riversand PIM)"]
 
-    P -->|Yes| Q[OMS Validation]
-    P -->|No| R[Exception Management]
+    O --> P["Business Rules Validation"]
 
-    Q --> S[Inventory Reservation]
+    P --> Q{"Eligible Recommendation?"}
 
-    S --> T{Reservation Successful}
+    Q -->|Yes| R["Order Validation (Manhattan Omni OMS)"]
 
-    T -->|Yes| U[Fulfillment Assignment]
-    T -->|No| R
+    Q -->|No| S["Exception Management"]
 
-    U --> V[Ship from Store]
-    U --> W[Warehouse Fulfillment]
-    U --> X[Dropship Fulfillment]
+    R --> T["Inventory Reservation (Manhattan Omni OMS)"]
 
-    V --> Y[Shipment Confirmation]
-    W --> Y
-    X --> Y
+    T --> U{"Reservation Successful?"}
 
-    Y --> Z[Customer Delivery and Analytics]
+    U -->|Yes| V["Fulfillment Assignment (Manhattan Omni OMS)"]
+
+    U -->|No| S
+
+    V --> W["Store Fulfillment (Manhattan Store App)"]
+
+    V --> X["Warehouse Fulfillment (Manhattan WMOS / JDA WMS)"]
+
+    V --> Y["Dropship Fulfillment (CommerceHub)"]
+
+    W --> Z["Delivery Orchestration (Delivery Solutions / Carrier APIs)"]
+
+    X --> Z
+    Y --> Z
+
+    Z --> AA["Customer Delivery"]
+
+    AA --> AB["Customer Notifications (SendGrid / Twilio)"]
+
+    AA --> AC["Analytics and Reporting (BigQuery / Power BI)"]
+
+    AC --> AD["Operational Monitoring (Grafana)"]
 ```
 
-## 8. Agentic AI Responsibilities
+The architecture is an independently reconstructed reference design.
+
+The actual availability of vendor APIs, inventory data, carrier rates and integration capabilities must be validated during technical discovery.
+
+## 8. Agentic AI Architecture & Agent Responsibilities
 
 ### 8.1 Inventory Intelligence Agent
 
-Purpose:
+#### Integrated Applications
 
-Identify eligible fulfillment locations with sufficient available-to-promise inventory.
+- Inventory Reference Management (Oracle RMS 12).
+- Available-to-Promise Inventory (Manhattan Omni OMS).
+- Warehouse Inventory (Manhattan WMOS / JDA WMS).
+- Product Information (Riversand PIM).
 
-Reference applications:
+#### Business Purpose
 
-- Manhattan OMS
-- Oracle RMS
-- Warehouse Management System
-- Store Inventory Services
+Identify eligible stores, distribution centers and fulfillment locations with sufficient available-to-promise inventory.
 
-Responsibilities:
+#### Agent Responsibilities
 
-- Check available inventory.
-- Exclude reserved or unavailable stock.
+- Retrieve available inventory.
 - Validate inventory freshness.
+- Evaluate available-to-promise quantities.
+- Exclude reserved and unavailable stock.
+- Consider safety-stock requirements.
 - Identify alternative fulfillment locations.
-- Detect inventory inconsistencies.
-- Consider configured safety-stock thresholds.
+- Evaluate product-specific fulfillment restrictions.
+- Flag inconsistent inventory records.
 
-Output:
+#### Product Management Approach
 
-Eligible fulfillment locations with inventory availability and data freshness indicators.
+I would collaborate with Oracle RMS, Manhattan OMS, supply chain and inventory stakeholders to define:
+
+- Inventory data ownership.
+- Inventory availability requirements.
+- Synchronization expectations.
+- Inventory freshness thresholds.
+- Reservation failure scenarios.
+- Business rules for safety-stock protection.
+
+Oracle RMS provides inventory reference information, while the authoritative available-to-promise quantity must come from the designated inventory availability system.
 
 ### 8.2 Location Intelligence Agent
 
-Purpose:
+#### Integrated Applications
 
-Evaluate fulfillment locations based on customer destination and delivery distance.
+- Location Intelligence Service (Google Maps Platform).
+- Customer Address Validation (Loqate / Addressy).
+- Fulfillment Location Data (Manhattan Omni OMS).
 
-Reference applications:
+#### Business Purpose
 
-- Google Maps Platform
-- Store Location Services
-- Warehouse Location Services
+Identify eligible fulfillment locations based on customer destination, distance and estimated travel time.
 
-Responsibilities:
+#### Agent Responsibilities
 
-- Identify eligible nearby stores.
-- Estimate delivery distances.
+- Validate the delivery location.
+- Identify nearby eligible stores.
+- Calculate estimated fulfillment distance.
 - Estimate travel duration.
-- Validate geographical serviceability.
-- Identify applicable fulfillment regions.
+- Identify geographical restrictions.
+- Compare alternative fulfillment locations.
 
-Output:
+#### Product Management Approach
 
-Location-based fulfillment alternatives.
+I would collaborate with UX, logistics, enterprise architecture and engineering teams to define:
+
+- Address validation requirements.
+- Location-based fulfillment rules.
+- Distance calculation requirements.
+- Customer delivery region eligibility.
+- API error and timeout handling.
+
+The closest store is not necessarily the most cost-efficient fulfillment option.
 
 ### 8.3 Logistics Cost Optimization Agent
 
-Purpose:
+#### Integrated Applications
 
-Evaluate the estimated total cost of fulfilling an order.
+- Logistics Cost Service (Delivery Solutions / Carrier Rate APIs).
+- Warehouse Fulfillment (Manhattan WMOS).
+- Store Fulfillment (Manhattan Store App).
+- Order Management (Manhattan Omni OMS).
+- Financial Cost Reference (Oracle Finance).
 
-Reference applications:
+#### Business Purpose
 
-- Delivery Solutions
-- Carrier Rate APIs
-- Warehouse Management System
-- Finance Cost Services
+Evaluate the total estimated cost associated with each eligible fulfillment option.
 
-Responsibilities:
+#### Agent Responsibilities
 
 - Estimate shipping charges.
-- Estimate handling and packaging costs.
-- Consider split-shipment expenses.
+- Evaluate packaging and handling costs.
 - Compare store and warehouse fulfillment costs.
-- Identify cost-efficient eligible options.
+- Evaluate applicable carrier rates.
+- Consider split shipment expenses.
+- Identify low-cost eligible fulfillment alternatives.
 
-Output:
+#### Total Fulfillment Cost
 
-Estimated total fulfillment cost for each candidate location.
+Total Fulfillment Cost =
+Shipping Cost +
+Handling Cost +
+Packaging Cost +
+Applicable Fulfillment Expenses +
+Split Shipment Cost
+
+#### Product Management Approach
+
+I would work with logistics, finance, supply chain and engineering teams to establish:
+
+- Standard cost calculation methodology.
+- Applicable carrier rate inputs.
+- Store handling cost assumptions.
+- Warehouse processing costs.
+- Cost data accuracy requirements.
+- Cost reconciliation methodology.
+
+Delivery Solutions would be evaluated for last-mile delivery estimates where supported. Parcel shipping rates may require separate carrier APIs or approved rate-card integrations.
 
 ### 8.4 Delivery SLA Agent
 
-Purpose:
+#### Integrated Applications
 
-Ensure that fulfillment recommendations support the promised customer delivery commitment.
+- Last-Mile Delivery Service (Delivery Solutions).
+- Order Management (Manhattan Omni OMS).
+- Location Intelligence (Google Maps Platform).
+- Store Fulfillment (Manhattan Store App).
+- Warehouse Management (Manhattan WMOS).
 
-Responsibilities:
+#### Business Purpose
 
-- Evaluate delivery service availability.
-- Compare expected delivery dates.
+Identify fulfillment options that can meet the promised customer delivery commitment.
+
+#### Agent Responsibilities
+
+- Validate delivery service availability.
+- Estimate fulfillment preparation time.
 - Consider store operating hours.
-- Evaluate fulfillment preparation time.
+- Evaluate warehouse processing time.
 - Consider carrier pickup schedules.
-- Exclude options that cannot meet mandatory delivery commitments.
+- Calculate estimated delivery dates.
+- Exclude locations that cannot meet mandatory delivery commitments.
 
-Output:
+#### Product Management Approach
 
-Estimated delivery commitment and SLA eligibility.
+I would collaborate with logistics partners, OMS teams and store operations to define:
+
+- Same-day delivery eligibility.
+- Customer delivery promise requirements.
+- Order preparation time.
+- Carrier pickup cut-off rules.
+- SLA breach handling.
+- Customer notification requirements.
 
 ### 8.5 Capacity & Risk Agent
 
-Purpose:
+#### Integrated Applications
 
-Evaluate operational constraints and fulfillment reliability.
+- Store Fulfillment (Manhattan Store App).
+- Warehouse Management (Manhattan WMOS / JDA WMS).
+- Order Management (Manhattan Omni OMS).
+- Historical Analytics (Google BigQuery - Proposed).
+- Operational Monitoring (Grafana).
 
-Responsibilities:
+#### Business Purpose
 
-- Consider store order processing capacity.
-- Evaluate existing fulfillment workload.
-- Identify stale inventory data.
-- Consider historical cancellation patterns.
-- Flag operational exceptions.
-- Identify locations requiring manual review.
+Ensure that an eligible fulfillment location has sufficient operational capacity to process the order.
 
-Output:
+#### Agent Responsibilities
 
-Capacity eligibility, operational risk indicators and exception flags.
+- Evaluate current fulfillment workload.
+- Consider store operational capacity.
+- Identify locations with high cancellation risk.
+- Detect stale or incomplete inventory information.
+- Identify operational disruptions.
+- Recommend alternative fulfillment locations.
+- Flag exceptions requiring human intervention.
 
-### 8.6 Orchestration Agent
+### 8.6 AI Orchestration Agent
 
-Purpose:
+#### Proposed Applications
 
-Coordinate the individual agents and consolidate their recommendations.
+- AI Orchestration (Google Vertex AI).
+- Microservices Hosting (Google Cloud Run).
+- Event Communication (Google Cloud Pub/Sub).
+- API Management (Google Apigee).
+- Enterprise Integration (TIBCO Integration Layer).
 
-Responsibilities:
+#### Business Purpose
 
-- Request information from approved application interfaces.
-- Consolidate structured agent outputs.
-- Identify missing or inconsistent information.
-- Apply business policies.
-- Generate explainable recommendations.
-- Escalate uncertain or conflicting results.
-- Submit eligible recommendations for OMS validation.
+Coordinate the individual agents, consolidate their findings and generate an explainable fulfillment recommendation.
 
-The orchestration agent does not have unrestricted authority to modify inventory or independently release orders.
+#### Agent Responsibilities
 
-## 9. Decision Engine & Business Rules
+- Retrieve structured outputs from individual agents.
+- Identify incomplete or conflicting data.
+- Apply approved business rules.
+- Rank eligible fulfillment candidates.
+- Generate decision explanations.
+- Trigger exception handling.
+- Submit recommendations to Manhattan Omni OMS.
 
-The proposed solution combines AI-assisted orchestration with deterministic business rules.
+The AI orchestration layer cannot independently override inventory restrictions, modify business policies or release customer orders.
 
-Hard constraints must be evaluated before optimization.
+## 9. Application Integration Matrix
 
-Mandatory eligibility conditions:
+| Source Application | Target Application | Proposed Data Exchange | Integration Approach |
+|---|---|---|---|
+| Digital Commerce Platform | Manhattan Omni OMS | Order ID, SKU, quantity, fulfillment preference | Order APIs / Events |
+| Manhattan Omni OMS | AI Orchestration (Vertex AI) | Order context and eligible fulfillment candidates | REST API |
+| Oracle RMS 12 | Inventory Intelligence Layer | Merchandise and inventory reference data | Authorized feeds / APIs |
+| Manhattan Omni OMS | Inventory Intelligence Layer | Available-to-promise inventory | Authorized inventory API |
+| Riversand PIM | Product Eligibility Layer | Product attributes and fulfillment restrictions | Product API / Feed |
+| Google Maps Platform | Location Intelligence Agent | Distance and estimated duration | REST API |
+| Delivery Solutions / Carrier APIs | Logistics Cost Agent | Available delivery options and estimated charges | Authorized APIs |
+| Delivery Solutions | Delivery SLA Agent | Delivery availability and estimates | Authorized APIs |
+| Manhattan Store App | Capacity & Risk Agent | Store fulfillment workload and operational status where available | Integration API / Events |
+| Manhattan WMOS | Capacity & Risk Agent | Warehouse capacity and fulfillment information | Integration API / Events |
+| AI Orchestration (Vertex AI) | Manhattan Omni OMS | Recommended location, estimated cost and reason codes | REST API |
+| Manhattan Omni OMS | Manhattan Store App | Validated store fulfillment assignment | OMS integration |
+| Manhattan Omni OMS | Manhattan WMOS | Validated warehouse fulfillment assignment | OMS integration |
+| Manhattan Omni OMS | CommerceHub | Eligible vendor fulfillment request | Vendor integration |
+| Fulfillment Event Layer | Google BigQuery | Order outcome and routing decision information | Pub/Sub / Data pipeline |
+| Google BigQuery | Power BI | Fulfillment performance metrics | Analytics connector |
+| Order Event Layer | SendGrid / Twilio | Customer notification events | Notification APIs |
+| Proposed Microservices | Grafana | Latency, failure and operational metrics | Monitoring integration |
+
+All interfaces are illustrative. Exact API specifications and connectivity would require validation with application owners and vendors.
+
+## 10. End-to-End Business Workflow
+
+```mermaid
+sequenceDiagram
+
+    participant C as Digital Commerce
+    participant O as Manhattan Omni OMS
+    participant A as Vertex AI Orchestrator
+    participant I as Oracle RMS / Inventory API
+    participant G as Google Maps
+    participant D as Delivery Solutions / Carrier APIs
+    participant F as Manhattan Store App / WMOS
+
+    C->>O: Submit customer order
+    O->>A: Request routing recommendation
+    A->>I: Request inventory reference and availability
+    I-->>A: Return inventory information
+    A->>G: Request location and route estimates
+    G-->>A: Return distance and duration
+    A->>D: Request delivery options and costs
+    D-->>A: Return available delivery estimates
+    A->>F: Request available fulfillment capacity
+    F-->>A: Return capacity information
+    A->>A: Validate constraints and rank candidates
+    A-->>O: Return recommendation and explanation
+    O->>O: Validate and reserve inventory
+    alt Reservation successful
+        O->>F: Release fulfillment order
+        F-->>O: Confirm fulfillment status
+    else Reservation unsuccessful
+        O->>A: Request controlled reevaluation
+    end
+    O-->>C: Update order status
+```
+
+## 11. Intelligent Order Routing Business Rules
+
+### Mandatory Eligibility Conditions
+
+Before any fulfillment location can be considered, the system must validate:
 
 - Sufficient available-to-promise inventory.
-- Valid fulfillment location.
 - Product fulfillment eligibility.
 - Customer delivery serviceability.
-- Sufficient operational capacity.
-- Compliance with mandatory delivery SLA.
-- Valid inventory reservation.
+- Store or warehouse operational capacity.
+- Applicable shipping restrictions.
+- Mandatory delivery SLA.
+- Successful inventory reservation before order release.
 
-After eligibility validation, the decision engine calculates a normalized score.
+### Decision Scoring Model
+
+Eligible locations are evaluated using a weighted scoring model.
 
 | Decision Factor | Illustrative Weight |
 |---|---:|
@@ -317,116 +515,69 @@ After eligibility validation, the decision engine calculates a normalized score.
 | Split Shipment Avoidance | 5% |
 | Total | 100% |
 
-Example scoring formula:
-
 Routing Score =
-0.35 x Cost Score +
-0.30 x SLA Score +
-0.20 x Inventory Reliability Score +
-0.10 x Capacity Score +
-0.05 x Shipment Consolidation Score
+(Cost Score x 0.35) +
+(SLA Score x 0.30) +
+(Inventory Reliability Score x 0.20) +
+(Capacity Score x 0.10) +
+(Shipment Consolidation Score x 0.05)
 
-Each factor is normalized to a 0–100 scale, with higher scores representing better outcomes.
+Each individual score is normalized to a 0–100 scale.
 
-These weights are hypothetical and should be calibrated using historical order data and controlled experiments.
+Mandatory business constraints take priority over weighted scores.
 
-## 10. Example Order Routing Scenario
+The scoring weights are independently proposed and would require calibration through historical order analysis and pilot testing.
 
-A customer places an order for two units of a product.
+## 12. Practical Order Routing Example
 
-The OMS identifies four potential fulfillment locations.
+A customer orders two units of a product online with a maximum delivery commitment of two days.
 
-All data below is synthetic.
+All example data is synthetic.
 
-| Fulfillment Location | Available Units | Estimated Cost | Delivery ETA | Eligibility |
-|---|---:|---:|---|---|
-| Store A | 12 | $5.00 | 1 Day | Eligible |
-| Store B | 20 | $3.50 | 1 Day | Eligible |
-| Store C | 1 | $2.50 | 1 Day | Not Eligible |
-| Warehouse A | 150 | $8.00 | 3 Days | Not Eligible if SLA is 2 Days |
+| Fulfillment Location | Available Units | Distance | Total Cost | Delivery ETA | Eligibility |
+|---|---:|---:|---:|---|---|
+| Store A | 12 | 5 Miles | $5.00 | 1 Day | Eligible |
+| Store B | 20 | 8 Miles | $3.50 | 1 Day | Eligible |
+| Store C | 1 | 2 Miles | $2.50 | 1 Day | Insufficient Inventory |
+| Warehouse A | 150 | 80 Miles | $8.00 | 3 Days | SLA Not Met |
 
-### Recommended Fulfillment
+### Recommended Location: Store B
 
-Store B, assuming comparable inventory reliability and fulfillment capacity.
-
-### Decision Explanation
+Assuming comparable inventory reliability and operational capacity, Store B is recommended because:
 
 - Sufficient inventory is available.
-- Delivery commitment can be achieved.
-- Estimated fulfillment cost is lower than Store A.
+- Delivery SLA can be achieved.
+- Total fulfillment cost is lower than Store A.
 - No split shipment is required.
-- Final routing is subject to successful inventory reservation.
 
-### Illustrative Cost Opportunity
+### Business Value
 
-Comparing Store B with Store A:
+Estimated savings per order:
 
-Estimated savings per order = $5.00 - $3.50 = $1.50
+$5.00 - $3.50 = $1.50
 
-Estimated fulfillment cost reduction = 30%
+Illustrative cost reduction: 30%.
 
-If 100,000 comparable eligible orders achieved the same saving:
+If 100,000 comparable eligible orders achieved the same savings:
 
-Potential gross savings = $150,000
+Potential gross savings = $150,000.
 
-This is a hypothetical calculation, not a measured business result. Platform, implementation and operational costs are excluded.
+These are hypothetical calculations and not actual client financial results.
 
-## 11. End-to-End Integration Workflow
+## 13. Representative API Integration
 
-### Step 1: Order Creation
+### Intelligent Routing Recommendation API
 
-The customer places an order through the digital commerce platform.
+Proposed components:
 
-The order is submitted to the OMS with:
+- Order Management (Manhattan Omni OMS).
+- API Management (Google Apigee).
+- AI Orchestration (Google Vertex AI).
+- Microservices Hosting (Google Cloud Run).
 
-- Order identifier.
-- Product identifiers.
-- Quantity.
-- Delivery destination.
-- Fulfillment preference.
-- Customer delivery commitment.
+The following API is independently created for demonstration purposes.
 
-### Step 2: Fulfillment Discovery
-
-The OMS requests eligible fulfillment candidates.
-
-Inventory, location and operational capacity information is retrieved through authorized application interfaces.
-
-### Step 3: AI-Assisted Evaluation
-
-The orchestration layer coordinates inventory, cost, location, SLA and risk evaluation.
-
-Agents return structured results rather than making independent fulfillment assignments.
-
-### Step 4: Decision Validation
-
-The deterministic decision engine excludes ineligible locations and ranks the remaining alternatives.
-
-### Step 5: OMS Approval
-
-The recommendation is returned to the OMS.
-
-The OMS validates the proposed fulfillment assignment and attempts inventory reservation.
-
-### Step 6: Order Release
-
-After successful validation and reservation, the OMS releases the order to the appropriate store, warehouse or vendor fulfillment platform.
-
-### Step 7: Shipment Confirmation
-
-The fulfillment application updates order status and shipment information.
-
-### Step 8: Performance Analysis
-
-Actual cost, delivery performance, cancellations and routing exceptions are captured for reporting and future evaluation.
-
-## 12. Sample API Integration
-
-The following endpoint and payload are independently created synthetic examples.
-
-They are not actual vendor or client API specifications.
-
-### Routing Recommendation Request
+### Request
 
 ```http
 POST /api/v1/fulfillment/recommendations
@@ -436,6 +587,7 @@ Content-Type: application/json
 ```json
 {
   "orderId": "DEMO-ORD-10001",
+  "sourceApplication": "MANHATTAN_OMS",
   "items": [
     {
       "sku": "DEMO-SKU-001",
@@ -445,12 +597,12 @@ Content-Type: application/json
   "deliveryRegion": "DEMO-REGION-01",
   "maxDeliveryDays": 2,
   "currency": "USD",
-  "fulfillmentPreference": "SHIP_TO_HOME",
+  "fulfillmentType": "SHIP_TO_HOME",
   "allowSplitShipment": false
 }
 ```
 
-### Routing Recommendation Response
+### Response
 
 ```json
 {
@@ -461,10 +613,15 @@ Content-Type: application/json
   "availableQuantity": 20,
   "estimatedFulfillmentCost": 3.50,
   "estimatedDeliveryDays": 1,
-  "eligible": true,
+  "decisionFactors": {
+    "inventoryAvailability": "ELIGIBLE",
+    "deliveryServiceability": "ELIGIBLE",
+    "operationalCapacity": "ELIGIBLE",
+    "deliverySla": "ELIGIBLE"
+  },
   "decisionReasons": [
-    "Sufficient available inventory",
-    "Delivery SLA satisfied",
+    "Sufficient inventory",
+    "Delivery commitment satisfied",
     "Lowest cost among comparable eligible candidates",
     "No split shipment required"
   ],
@@ -473,266 +630,366 @@ Content-Type: application/json
 }
 ```
 
-### Integration Requirements
+### API & Integration Requirements
 
-- Authentication and authorization.
+- Secure authentication and authorization.
 - Request and response schema validation.
-- Idempotency controls.
-- Configurable request timeouts.
-- Retry and failure handling.
-- Data freshness validation.
+- API versioning.
 - Correlation identifiers.
+- Idempotency controls.
+- Controlled retries.
+- Timeout management.
+- Error response handling.
+- Data freshness validation.
 - Audit logging.
-- Restricted application permissions.
-- Versioned API contracts.
+- Restricted AI agent permissions.
+- Transaction reconciliation.
 
-## 13. Event-Driven Integration Model
+These are synthetic APIs and not actual Manhattan, Google or client API specifications.
 
-Representative events:
+## 14. Event-Driven Integration
 
-| Event | Business Purpose |
-|---|---|
-| OrderCreated | Initiate fulfillment evaluation |
-| InventoryUpdated | Refresh available inventory information |
-| CapacityUpdated | Refresh fulfillment capacity |
-| RoutingRecommendationCreated | Record proposed routing decision |
-| InventoryReservationConfirmed | Confirm inventory availability |
-| InventoryReservationFailed | Trigger reevaluation |
-| OrderAssigned | Record confirmed fulfillment location |
-| OrderShipped | Update shipment status |
-| DeliveryCompleted | Capture delivery outcome |
-| OrderCancelled | Record cancellation and release eligible inventory |
+Proposed Event Communication Platform: Google Cloud Pub/Sub.
 
-The design should support duplicate event handling, controlled retries and reconciliation of failed events.
-
-## 14. Cross-Functional Collaboration
-
-| Team | Responsibility | My Proposed Product Contribution |
+| Event | Source Application Reference | Business Purpose |
 |---|---|---|
-| OMS Team | Order lifecycle and fulfillment rules | Define routing requirements and OMS ownership |
-| Supply Chain | Fulfillment strategy | Align inventory utilization and delivery objectives |
-| Store Operations | Store-level fulfillment capacity | Define capacity constraints and operational workflows |
-| Warehouse Team | Distribution center fulfillment | Define warehouse eligibility and allocation requirements |
-| AI Engineering | Agent development and evaluation | Define agent objectives, outputs and guardrails |
-| Data Engineering | Data quality and pipelines | Establish data availability and freshness requirements |
-| Enterprise Architecture | Integration and system design | Align application responsibilities and architectural dependencies |
-| Backend Engineering | APIs and orchestration services | Define functional requirements and interface expectations |
-| Logistics Partners | Delivery capabilities and costs | Align cost estimates and delivery commitments |
-| Finance | Cost and profitability analysis | Define cost measurement methodology |
-| Information Security | Access and data protection | Establish security and permission requirements |
-| QA and UAT | Functional and integration testing | Define acceptance criteria and failure scenarios |
-| SRE and DevOps | Deployment and reliability | Define monitoring, fallback and operational readiness |
-| Business Leadership | Investment and strategic priorities | Present roadmap, business case and expected benefits |
+| OrderCreated | Manhattan Omni OMS | Initiate routing evaluation |
+| InventoryUpdated | Oracle RMS / Inventory Availability Platform | Refresh inventory information |
+| CapacityUpdated | Manhattan Store App / WMOS | Refresh fulfillment capacity |
+| RoutingRecommendationCreated | Proposed AI Orchestration Layer | Record the recommendation |
+| InventoryReservationConfirmed | Manhattan Omni OMS | Confirm inventory reservation |
+| InventoryReservationFailed | Manhattan Omni OMS | Trigger reevaluation |
+| OrderAssigned | Manhattan Omni OMS | Record confirmed fulfillment location |
+| OrderShipped | Store / Warehouse Fulfillment | Update shipment status |
+| DeliveryCompleted | Delivery Solutions / Carrier | Capture delivery outcome |
+| OrderCancelled | Manhattan Omni OMS | Update order status and release eligible inventory |
 
-## 15. Representative Product Requirements
+The integration design must support duplicate event handling, retries, monitoring and reconciliation.
 
-| ID | Functional Requirement | Priority |
+## 15. Cross-Functional Collaboration & My Product Management Approach
+
+| Cross-Functional Team | Application / Responsibility | My Proposed Contribution |
 |---|---|---|
-| FR-001 | Retrieve eligible fulfillment locations | P0 |
-| FR-002 | Validate available-to-promise inventory | P0 |
-| FR-003 | Evaluate mandatory delivery commitments | P0 |
-| FR-004 | Calculate estimated fulfillment costs | P0 |
-| FR-005 | Evaluate location and operational capacity | P0 |
-| FR-006 | Exclude ineligible fulfillment locations | P0 |
-| FR-007 | Generate ranked fulfillment recommendations | P0 |
-| FR-008 | Explain the recommendation decision | P0 |
-| FR-009 | Require OMS validation before order release | P0 |
-| FR-010 | Confirm inventory reservation | P0 |
-| FR-011 | Support routing reevaluation on reservation failure | P0 |
-| FR-012 | Support fallback to existing OMS rules | P0 |
-| FR-013 | Capture decision history and audit information | P0 |
-| FR-014 | Optimize split shipments | P1 |
-| FR-015 | Support configurable decision weights | P1 |
-| FR-016 | Provide business performance reporting | P1 |
-| FR-017 | Support predictive fulfillment risk analysis | P2 |
+| OMS Product Team | Manhattan Omni OMS | Define order routing requirements and execution ownership |
+| Inventory Team | Oracle RMS 12 | Establish inventory data ownership and reference requirements |
+| Product Catalog Team | Riversand PIM | Identify SKU attributes and fulfillment restrictions |
+| Store Operations | Manhattan Store App | Define store capacity and operational requirements |
+| Warehouse Operations | Manhattan WMOS / JDA WMS | Define warehouse eligibility and fulfillment constraints |
+| Vendor Operations | CommerceHub | Define vendor fulfillment eligibility |
+| Logistics Team | Delivery Solutions / Carrier APIs | Define cost, serviceability and SLA requirements |
+| Location Intelligence Team | Google Maps Platform | Establish proximity and distance calculation requirements |
+| Enterprise Architecture | TIBCO / API Ecosystem | Align application integration architecture |
+| AI Engineering | Google Vertex AI | Define agent objectives, tool access and output validation |
+| Cloud Engineering | Google Cloud Run / Apigee | Define scalability and API management requirements |
+| Data Engineering | Google BigQuery / Pub/Sub | Establish event pipelines and data quality requirements |
+| Finance Team | Oracle Finance | Establish cost calculation and financial business case |
+| Analytics Team | Power BI | Define fulfillment performance KPIs |
+| Information Security | Enterprise Security Controls | Define permissions and customer data protection requirements |
+| QA and UAT | End-to-End Application Testing | Define acceptance criteria and exception scenarios |
+| SRE / DevOps | Grafana / Cloud Monitoring | Define performance monitoring and operational readiness |
+| Business Leadership | Product Investment and Strategy | Present roadmap, business case and expected outcomes |
 
-## 16. Non-Functional Requirements
+As a Technical Product Manager, my role is to connect business requirements, application capabilities, architecture dependencies and cross-functional engineering execution to deliver measurable product value.
 
-- Scalable architecture.
-- Secure application integrations.
-- Controlled access to operational data.
-- Configurable response-time budgets.
-- High availability for critical routing services.
-- Graceful degradation when AI services are unavailable.
-- Deterministic validation of business constraints.
-- Explainable recommendations.
-- Traceable and auditable decisions.
-- Monitoring and alerting.
-- Data minimization.
-- Predictable AI and infrastructure costs.
+## 16. Representative Product Requirements
 
-Performance and availability targets should be established using actual OMS requirements and pilot measurements.
+| ID | Functional Requirement | Application Reference | Priority |
+|---|---|---|---|
+| FR-001 | Retrieve order details | Manhattan Omni OMS | P0 |
+| FR-002 | Validate available-to-promise inventory | Manhattan OMS / Inventory Platform | P0 |
+| FR-003 | Retrieve product fulfillment attributes | Riversand PIM | P0 |
+| FR-004 | Calculate location proximity | Google Maps Platform | P0 |
+| FR-005 | Evaluate logistics costs | Delivery Solutions / Carrier APIs | P0 |
+| FR-006 | Validate delivery SLA | Delivery Solutions / Carrier APIs | P0 |
+| FR-007 | Evaluate fulfillment capacity | Manhattan Store App / WMOS | P0 |
+| FR-008 | Generate routing recommendations | Google Vertex AI / Decision Engine | P0 |
+| FR-009 | Explain recommendation decisions | AI Orchestration Layer | P0 |
+| FR-010 | Validate inventory reservation | Manhattan Omni OMS | P0 |
+| FR-011 | Release eligible fulfillment orders | Manhattan Omni OMS | P0 |
+| FR-012 | Support routing reevaluation | Manhattan OMS / AI Orchestration | P0 |
+| FR-013 | Support approved fallback routing | Manhattan Omni OMS | P0 |
+| FR-014 | Capture decision history | BigQuery | P0 |
+| FR-015 | Optimize split shipments | Manhattan OMS / Decision Engine | P1 |
+| FR-016 | Provide fulfillment analytics | Power BI | P1 |
+| FR-017 | Monitor integration failures | Grafana | P0 |
+| FR-018 | Support customer notifications | SendGrid / Twilio | P1 |
 
-## 17. Sample User Stories & Acceptance Criteria
+## 17. Non-Functional Requirements
 
-### User Story 1: Intelligent Routing
+- Scalable and modular architecture.
+- Secure application connectivity.
+- High availability of critical routing functions.
+- Configurable routing response-time budgets.
+- Reliable inventory synchronization.
+- Data freshness monitoring.
+- API request validation.
+- Event idempotency.
+- Controlled retry mechanisms.
+- Explainable AI decisions.
+- Traceable audit records.
+- Role-based access controls.
+- Customer data minimization.
+- Graceful degradation.
+- Predictable AI operating costs.
 
-As a fulfillment manager, I want orders to be assigned to an eligible cost-efficient location so that fulfillment expenses can be optimized.
+Actual performance targets would be established during discovery and validated through load testing.
+
+## 18. User Stories & Acceptance Criteria
+
+### User Story 1: Inventory Availability
+
+As an OMS Product Owner, I want to evaluate available-to-promise inventory so that orders are not assigned to locations with insufficient stock.
+
+Application references:
+
+- Manhattan Omni OMS.
+- Oracle RMS 12.
+- Manhattan WMOS.
 
 Acceptance Criteria:
 
 - Candidate locations have sufficient available inventory.
-- Mandatory delivery commitments are satisfied.
-- Operational capacity is validated.
-- Eligible locations are ranked using approved business rules.
-- The decision explanation is recorded.
+- Stale inventory information is identified.
+- Unavailable inventory is excluded.
+- Inventory reservation is confirmed before fulfillment release.
 
-### User Story 2: Inventory Reservation
+### User Story 2: Logistics Cost Optimization
 
-As an OMS product owner, I want inventory reservation to be confirmed before order assignment so that overselling and cancellation risks are reduced.
+As a Supply Chain Manager, I want to compare estimated fulfillment costs so that eligible orders can be routed cost-efficiently.
 
-Acceptance Criteria:
+Application references:
 
-- The OMS validates the routing recommendation.
-- Inventory reservation is confirmed before order release.
-- Reservation failures trigger controlled reevaluation.
-- Duplicate requests do not create duplicate reservations.
-
-### User Story 3: AI Decision Explainability
-
-As an operations manager, I want to understand why a fulfillment location was recommended so that routing decisions can be reviewed and improved.
+- Delivery Solutions.
+- Carrier Rate APIs.
+- Manhattan Omni OMS.
+- Oracle Finance.
 
 Acceptance Criteria:
 
-- Decision factors are recorded.
+- Eligible delivery options are evaluated.
+- Applicable shipping and handling costs are considered.
+- Options that violate mandatory SLA are excluded.
+- The recommended cost is recorded for subsequent reconciliation.
+
+### User Story 3: Location-Based Fulfillment
+
+As a Fulfillment Manager, I want to evaluate nearby fulfillment locations so that delivery speed and operational efficiency can be improved.
+
+Application references:
+
+- Google Maps Platform.
+- Loqate / Addressy.
+- Manhattan Omni OMS.
+
+Acceptance Criteria:
+
+- Delivery location is validated.
+- Eligible fulfillment locations are identified.
+- Estimated distances are calculated.
+- The nearest location is not selected when mandatory business constraints are violated.
+
+### User Story 4: Explainable AI Recommendation
+
+As an Operations Manager, I want to understand why an order was routed to a specific location so that the decision can be reviewed.
+
+Application references:
+
+- Google Vertex AI.
+- Manhattan Omni OMS.
+- BigQuery.
+- Power BI.
+
+Acceptance Criteria:
+
+- Decision reasons are recorded.
 - Eligibility exclusions are explainable.
-- Relevant data timestamps are captured.
-- Recommendations can be reviewed through audit records.
+- Recommendation timestamps are available.
+- Routing decisions are auditable.
 
-### User Story 4: AI Failure Handling
+### User Story 5: AI Service Failure
 
-As an operations manager, I want the OMS to continue operating when the AI service is unavailable so that customer orders are not unnecessarily delayed.
+As an OMS Product Owner, I want the existing order routing process to remain operational when the proposed AI service is unavailable.
+
+Application references:
+
+- Google Vertex AI.
+- Manhattan Omni OMS.
+- Grafana.
 
 Acceptance Criteria:
 
 - AI service failures are detected.
-- Existing approved OMS routing rules remain available.
+- Approved OMS fallback rules are available.
 - Failed recommendations are recorded.
-- Operations teams receive appropriate alerts.
+- Appropriate monitoring alerts are generated.
 
-## 18. AI Governance & Guardrails
+## 19. AI Governance & Responsible AI
 
-The solution must follow controlled and explainable decision-making principles.
+- Manhattan Omni OMS remains the authoritative order execution system.
+- Google Vertex AI provides decision support rather than unrestricted execution.
+- Deterministic validation is mandatory before fulfillment assignment.
+- AI agents cannot override inventory constraints.
+- AI agents cannot override mandatory delivery SLA.
+- AI-generated information must be validated against trusted application data.
+- Agents receive restricted application permissions.
+- Customer data is minimized.
+- External text and API responses are treated as untrusted inputs.
+- AI decision history is recorded.
+- Business rules and scoring weights are version-controlled.
+- Critical exceptions require approved human intervention.
+- Approved fallback mechanisms remain available.
+- AI cost and performance are monitored.
+- Model changes require evaluation before deployment.
 
-- The OMS remains the authoritative order execution system.
-- AI agents operate with restricted permissions.
-- Agents cannot override inventory or mandatory SLA constraints.
-- AI-generated information is validated against trusted application data.
-- Missing or stale data triggers fallback or exception handling.
-- Recommendations are auditable.
-- High-risk exceptions require human approval.
-- Sensitive customer information is minimized.
-- External text and application data are treated as untrusted inputs.
-- AI models cannot independently change business policies.
-- Routing weights are version-controlled.
-- Emergency rollback and service-disable mechanisms are available.
-- Model performance and decision consistency are regularly evaluated.
+## 20. Why Agentic AI Instead of Traditional Order Routing?
 
-## 19. Why Agentic AI Instead of Traditional Rule-Based Routing?
-
-| Capability | Traditional Rule-Based Routing | Proposed Agentic Solution |
+| Capability | Traditional Rule-Based Routing | Proposed Agentic AI Solution |
 |---|---|---|
-| Business Rules | Predefined and deterministic | Deterministic rules retained |
-| Data Evaluation | Configured inputs | Coordinated multi-source evaluation |
-| Exception Analysis | Manual or predefined | AI-assisted analysis |
-| Decision Explanation | Rule execution details | Structured business explanation |
-| Changing Conditions | Requires configured updates | Can evaluate refreshed data dynamically |
-| Order Execution | OMS-controlled | OMS-controlled |
-| Complexity | Generally lower | Higher integration and governance complexity |
-| AI Risk | Minimal | Requires evaluation and guardrails |
+| Order Execution | Manhattan OMS | Manhattan OMS |
+| Decision Support | Predefined rules | Coordinated multi-source evaluation |
+| Inventory Evaluation | Configured inventory logic | Inventory intelligence with validated data |
+| Logistics Cost | Configured cost rules | Evaluation of available cost information |
+| Exception Handling | Rules and manual intervention | AI-assisted exception analysis |
+| Decision Explanation | Rule execution details | Structured recommendation explanations |
+| Business Constraints | Deterministic rules | Deterministic rules retained |
+| Operational Complexity | Generally lower | Higher governance and integration complexity |
+| AI Governance | Limited requirement | Mandatory |
 
-Agentic AI should not be introduced simply because it is an emerging technology.
+Agentic AI should not be implemented merely because AI is an emerging technology.
 
-A deterministic optimization engine should remain the baseline.
+The deterministic optimization engine remains the baseline.
 
-The AI layer must demonstrate measurable incremental value in orchestration, exception analysis or decision support before broader deployment.
+The AI layer must demonstrate incremental value through improved orchestration, exception management or decision support before broader rollout.
 
-## 20. Representative UAT Scenarios
+## 21. Representative UAT Scenarios
 
-| Test Scenario | Expected Result |
-|---|---|
-| Multiple eligible stores | Return ranked fulfillment options |
-| Insufficient store inventory | Exclude unavailable location |
-| Lowest-cost location misses SLA | Exclude location |
-| Nearest store has no capacity | Evaluate alternative candidates |
-| Inventory data is stale | Apply fallback or request fresh data |
-| Store reservation fails | Reevaluate eligible locations |
-| Duplicate routing request | Prevent duplicate business processing |
-| AI service timeout | Use approved OMS fallback rules |
-| Logistics API unavailable | Apply approved fallback or manual review |
-| No eligible fulfillment location | Create controlled exception |
-| Split shipment prohibited | Exclude split-shipment options |
-| Unauthorized API request | Reject request |
-| Invalid AI-generated recommendation | Reject through deterministic validation |
-| Successful fulfillment | Capture actual cost and delivery outcome |
+| Test Scenario | Application Reference | Expected Result |
+|---|---|---|
+| Multiple eligible stores | Manhattan OMS | Ranked fulfillment options |
+| Insufficient inventory | Oracle RMS / Inventory API | Ineligible location excluded |
+| Nearest store unavailable | Google Maps / Manhattan OMS | Alternative candidate evaluated |
+| Cheapest carrier misses SLA | Delivery Solutions / Carrier API | Delivery option excluded |
+| Store capacity exceeded | Manhattan Store App | Alternative location evaluated |
+| Warehouse unavailable | Manhattan WMOS | Warehouse option excluded |
+| Invalid product attributes | Riversand PIM | Controlled eligibility exception |
+| Inventory reservation failure | Manhattan OMS | Controlled routing reevaluation |
+| AI service unavailable | Vertex AI | Approved OMS fallback initiated |
+| API timeout | Apigee / Integration Layer | Controlled retry or fallback |
+| Duplicate order request | Manhattan OMS | Duplicate processing prevented |
+| Duplicate event | Pub/Sub | Idempotent event handling |
+| Invalid AI output | Decision Engine | Recommendation rejected |
+| Delivery completed | Delivery Solutions / Carrier API | Fulfillment outcome recorded |
+| Notification event | SendGrid / Twilio | Eligible customer notification triggered |
+| Monitoring threshold breached | Grafana | Operational alert generated |
 
-## 21. Product Roadmap
+## 22. Product Roadmap
 
-### Phase 1: Discovery & Business Case
+```mermaid
+flowchart TD
 
-- Map existing order routing workflows.
-- Establish baseline fulfillment KPIs.
-- Identify operational pain points.
-- Evaluate existing OMS optimization capabilities.
-- Define success criteria.
+    A["Phase 1: Discovery and Business Case"]
 
-### Phase 2: Deterministic Optimization MVP
+    A --> B["Phase 2: OMS and Inventory Integration"]
 
-- Integrate representative inventory and cost services.
-- Implement hard business constraints.
-- Build candidate ranking.
-- Provide explainable routing recommendations.
-- Validate using synthetic and authorized historical data.
+    B --> C["Phase 3: Location and Logistics Integration"]
 
-### Phase 3: AI-Assisted Orchestration
+    C --> D["Phase 4: Deterministic Routing MVP"]
 
-- Introduce agent-based evaluation.
-- Add exception analysis.
-- Establish output validation and governance.
-- Compare AI-assisted decisions with the deterministic baseline.
+    D --> E["Phase 5: Agentic AI Orchestration"]
 
-### Phase 4: Shadow Mode & Pilot
+    E --> F["Phase 6: AI Governance and Integration Testing"]
 
-- Generate recommendations without changing live fulfillment.
-- Compare recommendations with existing OMS decisions.
-- Evaluate cost, SLA and operational risk.
-- Pilot controlled execution for eligible orders.
+    F --> G["Phase 7: Shadow Mode"]
 
-### Phase 5: Progressive Rollout
+    G --> H["Phase 8: Controlled Pilot"]
 
-- Expand approved fulfillment scenarios.
-- Monitor operational and financial outcomes.
-- Optimize rules and scoring weights.
-- Maintain rollback capability.
+    H --> I["Phase 9: Progressive Rollout"]
 
-## 22. Business KPIs & Proposed Success Targets
+    I --> J["Phase 10: KPI Monitoring and Optimization"]
+```
 
-The following are illustrative targets for product evaluation, not achieved results.
+### Phase 1: Discovery
 
-| KPI | Illustrative Target |
-|---|---|
-| Average Fulfillment Cost | 10–15% Reduction |
-| Order Cancellation Rate | 10% Relative Reduction |
-| Manual Routing Exceptions | 20–30% Reduction |
-| Delivery SLA Compliance | At Least Maintain Baseline |
-| Split Shipment Rate | 10% Relative Reduction |
-| Inventory Reservation Reliability | Improve Against Baseline |
-| Routing Decision Latency | Within Approved OMS Budget |
-| AI Recommendation Explainability | 100% Decision Logging |
-| Mandatory Constraint Violations | Zero Accepted Violations |
-| Net Business Value | Positive After AI and Operating Costs |
+- Understand existing Manhattan OMS routing capabilities.
+- Assess business problems and operational dependencies.
+- Identify baseline fulfillment KPIs.
+- Validate the business case.
 
-## 23. Financial Business Case
+### Phase 2: Enterprise Integration
 
-Illustrative assumptions:
+- Evaluate Oracle RMS inventory reference requirements.
+- Evaluate Manhattan OMS inventory availability interfaces.
+- Assess Riversand product attributes.
+- Identify application integration dependencies.
 
-- Monthly eligible orders: 100,000
-- Baseline average fulfillment cost: $6.00
-- Proposed average fulfillment cost: $5.40
-- Estimated monthly AI and integration operating cost: $10,000
-- Estimated one-time implementation cost: $300,000
+### Phase 3: Location & Logistics
 
-| Financial Metric | Hypothetical Value |
+- Evaluate Google Maps location intelligence.
+- Evaluate Delivery Solutions capabilities.
+- Assess carrier cost integrations.
+- Define delivery serviceability requirements.
+
+### Phase 4: Deterministic Routing MVP
+
+- Implement mandatory eligibility constraints.
+- Evaluate eligible fulfillment locations.
+- Rank candidates.
+- Generate explainable recommendations.
+
+### Phase 5: Agentic AI Orchestration
+
+- Introduce proposed Vertex AI agents.
+- Implement controlled tool access.
+- Establish agent evaluation and validation.
+- Measure incremental value against the baseline.
+
+### Phase 6: Shadow Mode & Pilot
+
+- Generate recommendations without changing live orders.
+- Compare proposed decisions against existing OMS routing.
+- Validate cost, SLA and operational outcomes.
+- Introduce controlled execution after approval.
+
+### Phase 7: Progressive Rollout
+
+- Expand approved scenarios.
+- Monitor application performance.
+- Evaluate realized business value.
+- Maintain fallback and rollback capabilities.
+
+## 23. Business KPIs & Proposed Success Targets
+
+| Business KPI | Illustrative Target | Measurement Application |
+|---|---|---|
+| Average Fulfillment Cost | 10–15% Reduction | Power BI / Finance Reporting |
+| Order Cancellation Rate | 10% Relative Reduction | Manhattan OMS / Power BI |
+| Manual Routing Exceptions | 20–30% Reduction | Manhattan OMS |
+| Delivery SLA Compliance | Maintain or Improve Baseline | Delivery Solutions / Carrier Reports |
+| Split Shipment Rate | 10% Relative Reduction | Manhattan OMS |
+| Inventory Reservation Reliability | Improve Against Baseline | Manhattan OMS |
+| Routing Decision Latency | Within Approved OMS Budget | Grafana |
+| Recommendation Auditability | 100% Decision Logging | BigQuery |
+| Mandatory Rule Violations | Zero Accepted Violations | Decision Engine |
+| AI Operating Cost | Within Approved Budget | Google Cloud Monitoring / Billing |
+| Net Business Value | Positive After Operating Costs | Finance / Power BI |
+
+All targets are proposed success criteria, not achieved production results.
+
+## 24. Illustrative Financial Business Case
+
+### Business Assumptions
+
+| Parameter | Assumed Value |
+|---|---:|
+| Monthly Eligible Orders | 100,000 |
+| Baseline Fulfillment Cost per Order | $6.00 |
+| Optimized Fulfillment Cost per Order | $5.40 |
+| AI and Integration Operating Cost per Month | $10,000 |
+| One-Time Implementation Cost | $300,000 |
+
+### Financial Outcomes
+
+| Financial Metric | Illustrative Value |
 |---|---:|
 | Baseline Monthly Fulfillment Cost | $600,000 |
 | Optimized Monthly Fulfillment Cost | $540,000 |
@@ -740,94 +997,136 @@ Illustrative assumptions:
 | Monthly Operating Cost | $10,000 |
 | Monthly Net Savings | $50,000 |
 | Annualized Net Savings | $600,000 |
+| First-Year Net Benefit After Implementation | $300,000 |
 | Simple Payback Period | 6 Months |
+| Simplified First-Year ROI | 100% |
 
-The business case uses synthetic assumptions and represents a steady-state scenario.
+These calculations assume steady-state performance throughout the year.
 
-Actual ROI must account for eligible order volumes, implementation effort, infrastructure expenses, rollout costs, operational changes and measured pilot results.
+Actual ROI would depend on implementation timelines, eligible order volume, pilot performance, infrastructure expenses, licensing costs and operational adoption.
 
-## 24. Risks & Mitigation
+No actual client financial data is included.
 
-| Risk | Proposed Mitigation |
-|---|---|
-| Incorrect AI recommendation | Deterministic validation |
-| Inventory inconsistency | Freshness checks and reservation controls |
-| OMS dependency failure | Controlled fallback |
-| Increased delivery delays | Mandatory SLA validation |
-| Unexpected AI operating costs | Usage budgets and cost monitoring |
-| Excessive system complexity | Phased MVP and baseline comparison |
-| Store operational overload | Capacity constraints |
-| Duplicate order processing | Idempotency controls |
-| Customer data exposure | Data minimization and restricted access |
-| Model performance degradation | Continuous evaluation and monitoring |
-| Unexplained decisions | Structured reasons and audit logging |
-| Unapproved order execution | OMS-controlled execution |
+## 25. Risks & Mitigation
 
-## 25. Expected Business Outcomes
+| Risk | Application Reference | Proposed Mitigation |
+|---|---|---|
+| Inventory inconsistency | Oracle RMS / Manhattan OMS | Freshness checks and reservation validation |
+| Incorrect product eligibility | Riversand PIM | Attribute validation |
+| Incorrect distance estimation | Google Maps Platform | Route and serviceability validation |
+| Unavailable carrier costs | Delivery Solutions / Carrier APIs | Approved rate-card fallback or exception handling |
+| AI-generated incorrect recommendation | Google Vertex AI | Deterministic validation |
+| AI service downtime | Vertex AI / Manhattan OMS | Existing OMS fallback rules |
+| Store capacity overload | Manhattan Store App | Capacity constraints |
+| Warehouse fulfillment failure | Manhattan WMOS | Alternative location evaluation |
+| Duplicate order processing | Manhattan OMS | Idempotency controls |
+| Duplicate events | Google Pub/Sub | Event deduplication |
+| Customer data exposure | Apigee / Cloud Security | Data minimization and secure access |
+| Excessive cloud expenses | Google Cloud Platform | Cost monitoring and budgets |
+| Delayed order processing | Grafana / OMS | Latency monitoring and fallback |
+| Inconsistent financial reporting | Oracle Finance / Power BI | Cost reconciliation |
 
-The proposed product aims to deliver:
+## 26. Expected Business Outcomes
 
-- Lower fulfillment and logistics costs.
-- Better utilization of store and warehouse inventory.
+The proposed Agentic AI solution aims to deliver:
+
+- Reduced logistics and fulfillment costs.
+- Improved store inventory utilization.
+- Better distribution of fulfillment workload.
+- Reduced avoidable order cancellations.
+- Improved customer delivery experience.
+- Reduced manual routing exceptions.
+- More explainable fulfillment decisions.
+- Improved coordination between enterprise applications.
 - Improved order routing visibility.
-- Reduced manual fulfillment exceptions.
-- More consistent customer delivery commitments.
-- Reduced unnecessary split shipments.
-- Improved operational decision-making.
-- Explainable and governed AI adoption.
+- Governed adoption of AI in retail operations.
 - Scalable omnichannel fulfillment capabilities.
+- Positive incremental business value.
 
-These are intended business outcomes. No production deployment or realized financial savings are claimed.
+These are proposed outcomes and require implementation, pilot testing and production measurement.
 
-## 26. Skills Demonstrated
+## 27. Technical Skills & Application Familiarity Demonstrated
 
-- AI Product Management
-- Agentic AI Product Strategy
-- Technical Product Management
-- Multi-Agent Architecture
-- Enterprise Order Management
-- Manhattan OMS Domain Knowledge
-- Omnichannel Retail
-- Inventory Management
-- Supply Chain Optimization
-- Logistics and Fulfillment
-- REST API Integration
-- Event-Driven Architecture
-- Cloud Product Strategy
-- Financial Business Case Development
-- AI Governance
-- Cross-Functional Leadership
-- Product Requirements
-- UAT and Acceptance Criteria
-- KPI and Performance Measurement
+### Product Management & Leadership
 
-## 27. Future Prototype Scope
+- Technical Product Management.
+- AI Product Strategy.
+- Product Discovery.
+- Product Roadmap.
+- Product Requirements.
+- Cross-Functional Collaboration.
+- Enterprise Integration Planning.
+- UAT and Acceptance Criteria.
+- Financial Business Case Development.
+- Product Analytics and KPI Measurement.
 
-An independently developed working prototype could include:
+### Enterprise Retail Application References
 
-- Synthetic order and inventory datasets.
-- Configurable fulfillment location scoring.
-- Interactive order routing simulation.
-- Cost and SLA comparison dashboard.
-- Agent decision explanations.
-- Business rule configuration.
-- Exception management.
-- Routing performance analytics.
+- Order Management (Manhattan Omni OMS).
+- Merchandise and Inventory Management (Oracle RMS 12).
+- Product Information Management (Riversand PIM).
+- Store Fulfillment (Manhattan Store App).
+- Warehouse Management (Manhattan WMOS / JDA WMS).
+- Dropship Management (CommerceHub).
+- Enterprise Integration (TIBCO).
+- Last-Mile Delivery (Delivery Solutions).
+- Financial Accounting (Oracle Finance).
+- Location Intelligence (Google Maps Platform).
+- Transactional Communication (SendGrid / Twilio).
+- Performance Monitoring (Grafana).
+- Business Intelligence (Power BI).
 
-Prototype implementation is a future portfolio deliverable and is not currently represented as a completed application.
+### Proposed AI & Cloud Architecture
+
+- Agentic AI Orchestration (Google Vertex AI).
+- Cloud Infrastructure (Google Cloud Platform).
+- Analytics Platform (BigQuery).
+- Event-Driven Integration (Pub/Sub).
+- Microservices Hosting (Cloud Run).
+- API Management (Apigee).
+- REST API Architecture.
+- Responsible AI and AI Governance.
+- Deterministic Optimization.
+- Explainable AI Decision-Making.
+
+Application references demonstrate domain familiarity and architectural understanding. Proposed technologies are not represented as completed hands-on implementations.
+
+## 28. Future Working Prototype
+
+A future independent working prototype could include:
+
+- Order Management Dashboard.
+- Synthetic SKU and inventory dataset.
+- Store and warehouse selection.
+- Location-based fulfillment simulation.
+- Configurable logistics costs.
+- Delivery SLA evaluation.
+- Inventory availability checks.
+- AI agent decision explanations.
+- Intelligent fulfillment recommendation.
+- Manual versus optimized routing comparison.
+- Cost savings calculator.
+- Exception management dashboard.
+- Fulfillment performance analytics.
+
+The prototype would use synthetic data and independent code without connecting to proprietary client systems.
 
 ## Confidentiality & Disclaimer
 
-This is an independently designed conceptual product case study informed by professional experience in enterprise retail, order management, application integration and automation.
+This is an independently designed conceptual product case study informed by my professional experience in enterprise retail technology, product management, order management, fulfillment and application integration.
 
-No client identity, proprietary source code, confidential business data or internal production documentation is disclosed.
+Client identity and confidential enterprise information have been excluded.
 
-Application names are used as technology references. Architecture diagrams, integration workflows, API examples, financial projections and business targets are illustrative and independently created.
+Application names are used for technology reference purposes. Architecture diagrams, application mappings, API specifications, integration workflows, product requirements, financial projections and business targets are independently created and illustrative.
+
+No proprietary source code, confidential production architecture, customer information or internal enterprise documentation is disclosed.
+
+No completed production deployment or actual financial outcome is claimed for the proposed Agentic AI solution.
 
 ---
 
 Author: Pranab Sarkar
 
-Senior Product Manager | Product Engineering Manager | AI & Digital Transformation
+Senior Product Manager | Product Engineering Leader | AI & Digital Transformation
 
 [LinkedIn](https://www.linkedin.com/in/pranab-sarkar-0b588446/) | [GitHub](https://github.com/pranabsarkar2008-boop)
