@@ -445,4 +445,4 @@ Author: Pranab Sarkar
 
 Senior Product Manager | Product Engineering Manager
 
-[LinkedIn](https://www.linkedin.com/in/pranab-sarkar-0b588446/) | [GitHub](https://github.com/pranabsarkar2008-boop)
+[GitHub](https://github.com/pranabsarkar2008-boop)
