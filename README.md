@@ -132,11 +132,3 @@ Proposed capabilities are not represented as completed implementations. Demonstr
 No confidential customer data, proprietary source code or restricted client documentation is intended to be disclosed.
 
 ---
-
-## Connect With Me
-
-**Pranab Sarkar**
-
-Product Management | Product Leadership | Technology & Digital Transformation
-
-[GitHub Professional Profile](https://github.com/pranabsarkar2008-boop)
